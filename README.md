@@ -1,0 +1,1 @@
+# Gig Economy Analysis\n\nGig Economy Analysis - Evidence-based systemic critique.\n\nKeywords: gig, economy, analysis\n\nView full investigation: https://ai-labor-truth.manus.space
